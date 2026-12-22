@@ -1,0 +1,20 @@
+# Environment variables (NEVER commit secrets to git)
+.env
+server/.env
+*.env.local
+
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Next.js build output & TypeScript cache
+.next/
+client/.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
